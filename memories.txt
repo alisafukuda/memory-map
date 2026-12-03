@@ -1,0 +1,153 @@
+# MY MEMORIES
+# The map shows your words exactly as you type them here.
+#
+# - Separate each memory with a line containing only: ---
+# - Still there: yes or no
+# - Area: Tokyo, Kamakura or Honolulu
+# - Location: latitude, longitude
+#     (open the map with ?find at the end of the address, then click a spot)
+# - Radius: size of the circle in meters (optional, 150 if left blank)
+# - Photo: a file name inside the "photos" folder (optional)
+# - Street View: a panorama ID, or a whole Google Maps address with a past date selected (optional)
+# - Description: always put this LAST. It can be as long as you like.
+#
+# Replace the three PLACEHOLDER entries below with your own.
+
+Name: Agostini
+Still there: no
+Area: Tokyo
+Location: 35.64615, 139.69508
+Radius: 10
+Photo:
+Description: Our favorite Italian restaurant growing up. Where I found my love for tomato pasta. Karen would always order the ゴルゴンゾーラのペンネ and I would always get the グリーンサラダ. Lunch was also delicious. We wouldn't order dessert there - instead, we would sneak to Lawson to get ice cream and duck as we passed by Agostini on our way home.
+
+---
+
+Name: Denny's
+Still there: no
+Area: Tokyo
+Location: 35.64623258835341, 139.6962177380569
+Radius: 10
+Photo:
+Description: Dad would take us here all the time growing up! Above Sushiko. I loved the bear-looking pancake set with the grape グミ nose. Sometimes I would experiment and get the pasta.
+
+---
+
+Name: Keynote
+Still there: no
+Area: Tokyo
+Location: 35.64629758522014, 139.69639589227262
+Radius: 10
+Photo:
+Street View: qLcs3YPpPUqUiVes6qhjkA
+Description: I only remember this place being close to home and that my heeleys didn't work on their floor.
+
+---
+
+Name: Lawson
+Still there: yes
+Area: Tokyo
+Location: 35.64656116924949, 139.6948987692905
+Radius: 10
+Photo:
+Description: Lawson aka best combini + Gramps house above of course
+
+---
+
+Name: 鎌倉
+Still there: yes
+Area: Kamakura
+Location: 35.307923997771375, 139.54975098507853
+Radius: 10
+Photo:
+Description: Our favorite weekend spot + Jill's favorite place of all time
+
+---
+
+Name: Double Doors
+Still there: yes
+Area: Kamakura
+Location: 35.305473475494026, 139.5113393057212
+Radius: 10
+Photo:
+Description: Fries on newspaper
+
+---
+
+Name: Zushi Marina Park
+Still there: yes
+Area: Kamakura
+Location: 35.29562422537494, 139.55457113913266
+Radius: 10
+Photo:
+Description: The best spot to bicycle to. We used to say this was like being on a セット
+
+---
+
+Name: トミーさんの蕎麦屋さん
+Still there: no
+Area: Tokyo
+Location: 35.64639302150959, 139.6951102236976
+Radius: 10
+Photo:
+Description: Our favorite soba spot, many memories with トミーさん and his wife. Where I discovered my love for カレーうどん
+
+---
+
+Name: 山本ハンバーグ, old location
+Still there: yes
+Area: Tokyo
+Location: 35.64710946094648, 139.6955682005888
+Radius: 10
+Photo:
+Description: Covid takeout spot. Love the garlic hamburg
+
+---
+
+Name: Jill's hairdresser
+Still there: no
+Area: Tokyo
+Location: 35.64673936063073, 139.69634568812052
+Radius: 10
+Photo:
+Description: They would put a cute bow on her after each haircut. One time she was on their front poster
+
+---
+
+Name: BR
+Still there: yes
+Area: Tokyo
+Location: 35.64511162561649, 139.69785700574886
+Radius: 10
+Photo:
+Description: Popping shower, dessert after dinner parties
+
+---
+
+Name: Sugekari 公園
+Still there: yes
+Area: Tokyo
+Location: 35.65043151362607, 139.69386109461325
+Radius: 10
+Photo:
+Description: Childhood park, went with Madel, family
+
+---
+
+Name: Karasumori
+Still there: yes
+Area: Tokyo
+Location: 35.644369586095436, 139.69235195948096
+Radius: 10
+Photo:
+Description: Our dreaded spot that has now become nostalgic
+
+---
+
+Name: Breakfast taco place
+Still there: yes
+Area: Tokyo
+Location: 35.63860665545879, 139.66808500997536
+Radius: 10
+Photo:
+Description: Early morning breakfast spot! We love going here
